@@ -178,7 +178,7 @@ variable "create_instance_profile" {
 variable "rhel9_ami_name" {
   description = "Search string for RHEL 9 AMI"
   type        = string
-  default     = "RHEL-9.7*Hourly*"
+  default     = "RHEL-9.8*Hourly*"
 }
 variable "rhel8_ami_name" {
   description = "Search string for RHEL 8 AMI"
@@ -188,7 +188,7 @@ variable "rhel8_ami_name" {
 variable "rhel10_ami_name" {
   description = "Search string for RHEL 10 AMI"
   type        = string
-  default     = "RHEL-10*Hourly*"
+  default     = "RHEL-10.2*Hourly*"
 }
 
 # Gateway LB variables (legacy - to be refactored in future phase)
